@@ -1,0 +1,7 @@
+- descripción proyecto
+- arquitectura sistema
+- cómo entrenar modelo
+- cómo correr cámara
+- cómo conectar ESP32
+- resultados
+- autores
